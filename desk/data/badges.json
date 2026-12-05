@@ -126,6 +126,12 @@
     "dark": "https://img.shields.io/badge/Vite-333333?style=flat&logo=vite&logoColor=646CFF"
   },
   {
+    "name": "firebase",
+    "alt": "Firebase",
+    "light": "https://img.shields.io/badge/Firebase-F3F5F7?style=flat&logo=firebase&logoColor=DD2C00",
+    "dark": "https://img.shields.io/badge/Firebase-333333?style=flat&logo=firebase&logoColor=DD2C00"
+  },
+  {
     "name": "react",
     "alt": "React",
     "light": "https://img.shields.io/badge/React-F3F5F7?style=flat&logo=react&logoColor=61DAFB",
@@ -136,12 +142,6 @@
     "alt": "Vercel",
     "light": "https://img.shields.io/badge/Vercel-F3F5F7?style=flat&logo=vercel&logoColor=1F2328",
     "dark": "https://img.shields.io/badge/Vercel-333333?style=flat&logo=vercel&logoColor=FFFFFF"
-  },
-  {
-    "name": "firebase",
-    "alt": "Firebase",
-    "light": "https://img.shields.io/badge/Firebase-F3F5F7?style=flat&logo=firebase&logoColor=DD2C00",
-    "dark": "https://img.shields.io/badge/Firebase-333333?style=flat&logo=firebase&logoColor=DD2C00"
   },
   {
     "name": "website",
