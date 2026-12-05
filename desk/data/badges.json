@@ -42,6 +42,12 @@
     "dark": "https://img.shields.io/badge/Notion-333333?style=flat&logo=notion&logoColor=FFFFFF"
   },
   {
+    "name": "obsidian",
+    "alt": "Obsidian",
+    "light": "https://img.shields.io/badge/Obsidian-F3F5F7?style=flat&logo=obsidian&logoColor=7C3AED",
+    "dark": "https://img.shields.io/badge/Obsidian-333333?style=flat&logo=obsidian&logoColor=7C3AED"
+  },
+  {
     "name": "figma",
     "alt": "Figma",
     "light": "https://img.shields.io/badge/Figma-F3F5F7?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMzg0IiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiPjxnIGZpbGw9IiMxZjIzMjgiPjxwYXRoIGZpbGw9IiMwQUNGODMiIGQ9Ik02NCAzODRjMzUuMzI4IDAgNjQtMjguNjcyIDY0LTY0di02NEg2NGMtMzUuMzI4IDAtNjQgMjguNjcyLTY0IDY0czI4LjY3MiA2NCA2NCA2NCIvPjxwYXRoIGZpbGw9IiNBMjU5RkYiIGQ9Ik0wIDE5MmMwLTM1LjMyOCAyOC42NzItNjQgNjQtNjRoNjR2MTI4SDY0Yy0zNS4zMjggMC02NC0yOC42NzItNjQtNjQiLz48cGF0aCBmaWxsPSIjRjI0RTFFIiBkPSJNMCA2NEMwIDI4LjY3MiAyOC42NzIgMCA2NCAwaDY0djEyOEg2NEMyOC42NzIgMTI4IDAgOTkuMzI4IDAgNjQiLz48cGF0aCBmaWxsPSIjRkY3MjYyIiBkPSJNMTI4IDBoNjRjMzUuMzI4IDAgNjQgMjguNjcyIDY0IDY0cy0yOC42NzIgNjQtNjQgNjRoLTY0eiIvPjxwYXRoIGZpbGw9IiMxQUJDRkUiIGQ9Ik0yNTYgMTkyYzAgMzUuMzI4LTI4LjY3MiA2NC02NCA2NHMtNjQtMjguNjcyLTY0LTY0czI4LjY3Mi02NCA2NC02NHM2NCAyOC42NzIgNjQgNjQiLz48L2c%2BPC9zdmc%2BCg%3D%3D",
@@ -84,6 +90,12 @@
     "dark": "https://img.shields.io/badge/ChatGPT-333333?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjYwIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiPjxnIGZpbGw9IiNmZmZmZmYiPjxwYXRoIGQ9Ik0yMzkuMTg0IDEwNi4yMDNhNjQuNzIgNjQuNzIgMCAwIDAtNS41NzYtNTMuMTAzQzIxOS40NTIgMjguNDU5IDE5MSAxNS43ODQgMTYzLjIxMyAyMS43NEE2NS41ODYgNjUuNTg2IDAgMCAwIDUyLjA5NiA0NS4yMmE2NC43MiA2NC43MiAwIDAgMC00My4yMyAzMS4zNmMtMTQuMzEgMjQuNjAyLTExLjA2MSA1NS42MzQgOC4wMzMgNzYuNzRhNjQuNjcgNjQuNjcgMCAwIDAgNS41MjUgNTMuMTAyYzE0LjE3NCAyNC42NSA0Mi42NDQgMzcuMzI0IDcwLjQ0NiAzMS4zNmE2NC43MiA2NC43MiAwIDAgMCA0OC43NTQgMjEuNzQ0YzI4LjQ4MS4wMjUgNTMuNzE0LTE4LjM2MSA2Mi40MTQtNDUuNDgxYTY0Ljc3IDY0Ljc3IDAgMCAwIDQzLjIyOS0zMS4zNmMxNC4xMzctMjQuNTU4IDEwLjg3NS01NS40MjMtOC4wODMtNzYuNDgzbS05Ny41NiAxMzYuMzM4YTQ4LjQgNDguNCAwIDAgMS0zMS4xMDUtMTEuMjU1bDEuNTM1LS44N2w1MS42Ny0yOS44MjVhOC42IDguNiAwIDAgMCA0LjI0Ny03LjM2N3YtNzIuODVsMjEuODQ1IDEyLjYzNmMuMjE4LjExMS4zNy4zMi40MDkuNTYzdjYwLjM2N2MtLjA1NiAyNi44MTgtMjEuNzgzIDQ4LjU0NS00OC42MDEgNDguNjAxTTM3LjE1OCAxOTcuOTNhNDguMzUgNDguMzUgMCAwIDEtNS43ODEtMzIuNTg5bDEuNTM0LjkyMWw1MS43MjIgMjkuODI2YTguMzQgOC4zNCAwIDAgMCA4LjQ0MSAwbDYzLjE4MS0zNi40MjV2MjUuMjIxYS44Ny44NyAwIDAgMS0uMzU4LjY2NWwtNTIuMzM1IDMwLjE4NGMtMjMuMjU3IDEzLjM5OC01Mi45NyA1LjQzMS02Ni40MDQtMTcuODAzTTIzLjU0OSA4NS4zOGE0OC41IDQ4LjUgMCAwIDEgMjUuNTgtMjEuMzMzdjYxLjM5YTguMjkgOC4yOSAwIDAgMCA0LjE5NSA3LjMxNmw2Mi44NzQgMzYuMjcybC0yMS44NDUgMTIuNjM2YS44Mi44MiAwIDAgMS0uNzY3IDBMNDEuMzUzIDE1MS41M2MtMjMuMjExLTEzLjQ1NC0zMS4xNzEtNDMuMTQ0LTE3LjgwNC02Ni40MDV6bTE3OS40NjYgNDEuNjk1bC02My4wOC0zNi42M0wxNjEuNzMgNzcuODZhLjgyLjgyIDAgMCAxIC43NjggMGw1Mi4yMzMgMzAuMTg0YTQ4LjYgNDguNiAwIDAgMS03LjMxNiA4Ny42MzV2LTYxLjM5MWE4LjU0IDguNTQgMCAwIDAtNC40LTcuMjEzbTIxLjc0Mi0zMi42OWwtMS41MzUtLjkyMmwtNTEuNjE5LTMwLjA4MWE4LjM5IDguMzkgMCAwIDAtOC40OTIgMEw5OS45OCA5OS44MDhWNzQuNTg3YS43Mi43MiAwIDAgMSAuMzA3LS42NjVsNTIuMjMzLTMwLjEzM2E0OC42NTIgNDguNjUyIDAgMCAxIDcyLjIzNiA1MC4zOTF6TTg4LjA2MSAxMzkuMDk3bC0yMS44NDUtMTIuNTg1YS44Ny44NyAwIDAgMS0uNDEtLjYxNFY2NS42ODVhNDguNjUyIDQ4LjY1MiAwIDAgMSA3OS43NTctMzcuMzQ2bC0xLjUzNS44N2wtNTEuNjcgMjkuODI1YTguNiA4LjYgMCAwIDAtNC4yNDYgNy4zNjd6bTExLjg2OC0yNS41OEwxMjguMDY3IDk3LjNsMjguMTg4IDE2LjIxOHYzMi40MzRsLTI4LjA4NiAxNi4yMThsLTI4LjE4OC0xNi4yMTh6Ii8%2BPC9nPjwvc3ZnPgo%3D"
   },
   {
+    "name": "gemini",
+    "alt": "Gemini",
+    "light": "https://img.shields.io/badge/Gemini-F3F5F7?style=flat&logo=googlegemini&logoColor=8E75B2",
+    "dark": "https://img.shields.io/badge/Gemini-333333?style=flat&logo=googlegemini&logoColor=8E75B2"
+  },
+  {
     "name": "claude-code",
     "alt": "Claude Code",
     "light": "https://img.shields.io/badge/Claude%20Code-F3F5F7?style=flat&logo=claudecode&logoColor=D97757",
@@ -124,6 +136,12 @@
     "alt": "Vercel",
     "light": "https://img.shields.io/badge/Vercel-F3F5F7?style=flat&logo=vercel&logoColor=1F2328",
     "dark": "https://img.shields.io/badge/Vercel-333333?style=flat&logo=vercel&logoColor=FFFFFF"
+  },
+  {
+    "name": "firebase",
+    "alt": "Firebase",
+    "light": "https://img.shields.io/badge/Firebase-F3F5F7?style=flat&logo=firebase&logoColor=DD2C00",
+    "dark": "https://img.shields.io/badge/Firebase-333333?style=flat&logo=firebase&logoColor=DD2C00"
   },
   {
     "name": "website",
