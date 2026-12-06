@@ -2,7 +2,7 @@
 
 Based in Toronto, I'm currently a Lead Product Designer @ <picture><img src="desk/data/logos/rbc.svg" height="16" align="absmiddle" alt=""></picture> RBC Wealth Management, making self-directed investing approachable for everyone. Over the past several years, I've been leading design for both traditional and on-chain financial products. I work end-to-end, from defining the problem to designing the experience and getting it to a production-ready(ish) state.
 
-In my off time, I work on side projects like Flowbox, a user flow builder I made, along with Figma plugins, VS Code extensions, and Claude skills that package up how I work.
+In my off time, I work on side projects like Canopy: a fall colors tracker for Ontario, Flowbox: a lightweight user-flow builder, and Reel Book: a personal movies and TV show tracker. I also enjoy creating Figma plugins, VS Code extensions, and Claude skills that package up how I work.
 
 <details>
 <summary><b>🛠️ Stack &amp; Workflow</b></summary>
